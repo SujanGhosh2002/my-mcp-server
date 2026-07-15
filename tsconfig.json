@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    /* Language & Environment */
+    "target": "ES2022",                          /* Use modern JavaScript features. */
+    "lib": ["ES2022"],                           /* Include ES2022 type definitions. */
+    "module": "Node16",                          /* Use Node.js module resolution (ESM compatible). */
+    "moduleResolution": "Node16",                /* Node16 resolves .js extensions correctly for ESM. */
+
+    /* Output Options */
+    "outDir": "./dist",                          /* Compiled JS output directory. */
+    "rootDir": "./src",                          /* Root directory of source files. */
+    "declaration": true,                         /* Generate .d.ts type declaration files. */
+    "sourceMap": true,                           /* Generate source maps for debugging. */
+
+    /* Type Checking */
+    "strict": true,                              /* Enable all strict type-checking options. */
+    "noUnusedLocals": true,                      /* Report errors on unused local variables. */
+    "noUnusedParameters": true,                  /* Report errors on unused parameters. */
+    "noImplicitReturns": true,                   /* Ensure all code paths return a value. */
+    "noFallthroughCasesInSwitch": true,          /* Disallow fallthrough in switch statements. */
+
+    /* Module Resolution */
+    "esModuleInterop": true,                     /* Enables emit interoperability between CommonJS and ES Modules. */
+    "forceConsistentCasingInFileNames": true,    /* Disallow inconsistently-cased references. */
+    "resolveJsonModule": true,                   /* Allow importing .json files. */
+    "skipLibCheck": true                         /* Skip type checking of declaration files for faster builds. */
+  },
+  "include": ["src/**/*"],                       /* Compile all files under the src directory. */
+  "exclude": ["node_modules", "dist"]            /* Exclude dependencies and build output. */
+}
